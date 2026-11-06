@@ -1,6 +1,10 @@
 This is the schema for Arduino Nano at the bare minimum, but other Arduino boards should have the similar setups, so don't worry about it (unless you are using a very custom board, obviously).
 
-<img width="1920" height="1080" alt="gun_arduino" src="https://github.com/user-attachments/assets/3dd462e5-17fe-42c7-a578-43ca23225436" />
+<img width="756" height="425" alt="gun_arduino" src="https://github.com/user-attachments/assets/eacc6fa6-e09b-46bb-8f91-4b93c9cb1d5b" />
+
+There will be 3 buttons on the top in order to have extra controls 
+- More always better, as long as you can even hold your gun properly after...
+2 buttons below represents trigger and reload.
 
 P.S: You can always add a pull-up resistors (preferably 1k ohm) to assist with the button handling.
 
