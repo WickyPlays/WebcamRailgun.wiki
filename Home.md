@@ -1,0 +1,1 @@
+WebcamRailgun is a computer vision project that transforms a webcam into a mouse/keyboard pointing device. The system uses classic OpenCV techniques to detect and track a target screen in the webcam feed, allowing the pointer direction to be mapped to mouse cursor coordinates or keyboard inputs; using a Flet-based GUI for easy configuration and button mapping.
