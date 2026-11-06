@@ -4,6 +4,7 @@ This is the schema for Arduino Nano at the bare minimum, but other Arduino board
 
 There will be 3 buttons on the top in order to have extra controls 
 - More always better, as long as you can even hold your gun properly after...
+
 2 buttons below represents trigger and reload.
 
 P.S: You can always add a pull-up resistors (preferably 1k ohm) to assist with the button handling.
